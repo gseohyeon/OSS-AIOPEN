@@ -115,3 +115,8 @@ py -m unittest discover -s tests -v
 ```
 
 테스터는 `docs/TEST_NORMAL_TEMPLATE.md`, `docs/TEST_ERROR_TEMPLATE.md`를 이용해 결과를 Markdown으로 기록할 수 있습니다.
+
+## 프로젝트 상태
+
+점메추봇의 주요 기능 구현과 테스트를 완료하였으며,
+최종 발표를 위한 시연 준비를 진행하였습니다.
